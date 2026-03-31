@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e37309ffc3233210d70bb342b4013196" label="Dogs" max_length="40" name="u_dogs" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <element display="true" label="Name" mandatory="true" max_length="100" name="u_name" type="string"/>
+        <element label="Adoption center" max_length="32" name="u_adoption_center" reference="u_adoption_center" type="reference"/>
+        <element label="Picture" max_length="40" name="u_picture" type="user_image"/>
+        <element label="Bio" max_length="4000" name="u_bio" type="string"/>
+        <element choice="3" label="Breed" max_length="40" name="u_breed" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Labrador" value="Labrador"/>
+                <element inactive_on_update="false" label="Mixed" value="Mixed"/>
+                <element inactive_on_update="false" label="Vuchnjak" value="Vuchnjak"/>
+            </choice>
+        </element>
+        <element label="Age" max_length="40" name="u_age" type="integer"/>
+        <element label="Shots" max_length="40" name="u_shots" type="boolean"/>
+        <element label="Neutered" max_length="40" name="u_neutered" type="boolean"/>
+        <element choice="1" label="Status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Adopted" sequence="2" value="Adopted"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="Active"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="Pending"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="u_adoption_center"/>
+        </index>
+    </element>
+</database>

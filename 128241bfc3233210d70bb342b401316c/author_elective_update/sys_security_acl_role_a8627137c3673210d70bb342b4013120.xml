@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 16:37:52</sys_created_on>
+        <sys_id>a8627137c3673210d70bb342b4013120</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_adoption_center.u_adoption_center_user</sys_name>
+        <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+        <sys_security_acl display_value="u_adoption_center">20627137c3673210d70bb342b401311a</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_a8627137c3673210d70bb342b4013120</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 16:37:52</sys_updated_on>
+        <sys_user_role display_value="u_adoption_center_user" name="u_adoption_center_user">d8627df3c3673210d70bb342b4013157</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Fetch">128241bfc3233210d70bb342b401316c</application>
+        <file_path/>
+        <instance_id>858f0cae934ade18d9f6ddd548373ceb</instance_id>
+        <instance_name>dev291923</instance_name>
+        <name>sys_security_acl_role_a8627137c3673210d70bb342b4013120</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-17 16:37:52</sys_created_on><sys_id>a8627137c3673210d70bb342b4013120</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_adoption_center.u_adoption_center_user</sys_name><sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package><sys_policy/><sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope><sys_security_acl display_value="u_adoption_center">20627137c3673210d70bb342b401311a</sys_security_acl><sys_update_name>sys_security_acl_role_a8627137c3673210d70bb342b4013120</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-17 16:37:52</sys_updated_on><sys_user_role display_value="u_adoption_center_user" name="u_adoption_center_user">d8627df3c3673210d70bb342b4013157</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-340948432</payload_hash>
+        <record_name>u_adoption_center.u_adoption_center_user</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 16:37:52</sys_created_on>
+        <sys_id>20627137c3673210d70bb342b4013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cfca932d10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 16:37:52</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>a4627137dc673210a644d90d14771325</update_guid>
+        <update_guid_history>a4627137dc673210a644d90d14771325:-340948432</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="u_adoption_center.u_adoption_center_user">aeaabe88c3333210d70bb342b40131ec</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 16:32:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>0895aa10a4f24784817cdbfacea84b79</sys_id>
+        <sys_metadata>a8627137c3673210d70bb342b4013120</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_adoption_center.u_adoption_center_user</sys_name>
+        <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+        <sys_parent display_value="u_adoption_center">20627137c3673210d70bb342b401311a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+        <sys_scope_delete display_value="">c92fd61c4bbf4be5909cf2aa8d268e99</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_a8627137c3673210d70bb342b4013120</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_a8627137c3673210d70bb342b4013120">20627137c3673210d70bb342b4013126</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 16:32:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

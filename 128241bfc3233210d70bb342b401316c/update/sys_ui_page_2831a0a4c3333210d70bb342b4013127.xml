@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script><![CDATA[jQuery('#addDog').click(function() {
+
+    var ga = new GlideAjax('fetchUtils'); 
+
+    ga.addParam('sysparm_name', 'CreateDog');
+    ga.addParam('sysparm_dog_name', jQuery('#dogName').val());
+    ga.addParam('sysparm_dog_age', jQuery('#dogAge').val());
+    ga.addParam('sysparm_dog_neutered', jQuery('#dogNeutered').is(':checked'));
+    ga.addParam('sysparm_dog_shots', jQuery('#dogShots').is(':checked'));
+
+    ga.getXMLAnswer(function(answer) {  
+        fetchBallBack(answer);
+    });
+});
+
+function fetchBallBack(answer) {
+
+    if (!answer) {
+        jQuery('#message').html('<p>Error creating dog</p>');
+        return;
+    }
+
+    var answer = answer.split('|');
+
+    jQuery('#message').html(
+        '<p>' + answer[0] + ' has successfully been created. Dog ID: ' + answer[1] + '</p>' +
+        '<br/><a href="' + answer[2] + '">View Dog Record</a>'
+    );
+}
+]]></client_script>
+        <description>0</description>
+        <direct>false</direct>
+        <endpoint/>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide">
+
+    <h1>New Dog</h1>
+
+    <form class="form-horizontal">
+
+        <!-- Dog Name -->
+        <div class="form-group">
+            <label for="dogName" class="col-sm-2 control-label">Name of dog</label>
+            <div class="col-sm-10">
+                <input type="text" class="form-control" id="dogName" />
+            </div>
+        </div>
+
+        <!-- Dog Age (optional input instead of checkbox) -->
+        <div class="form-group">
+            <label for="dogAge" class="col-sm-2 control-label">Age of dog</label>
+            <div class="col-sm-10">
+                <input type="number" class="form-control" id="dogAge" />
+            </div>
+        </div>
+
+        <!-- Shots -->
+        <div class="form-group">
+            <div class="col-sm-offset-2 col-sm-10">
+                <div class="checkbox">
+                    <label>
+                        <input type="checkbox" id="dogShots" />
+                        Shots
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Neutered -->
+        <div class="form-group">
+            <div class="col-sm-offset-2 col-sm-10">
+                <div class="checkbox">
+                    <label>
+                        <input type="checkbox" id="dogNeutered" />
+                        Neutered
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button -->
+        <div class="form-group">
+            <div class="col-sm-offset-2 col-sm-10">
+                <button id="addDog" type="button" class="btn btn-default">
+                    Add Dog
+                </button>
+            </div>
+        </div>
+
+        <!-- Message -->
+        <div id="message"></div>
+
+    </form>
+
+</j:jelly>]]></html>
+        <name>Create Dog</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-19 19:40:21</sys_created_on>
+        <sys_id>2831a0a4c3333210d70bb342b4013127</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Create Dog</sys_name>
+        <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+        <sys_update_name>sys_ui_page_2831a0a4c3333210d70bb342b4013127</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-24 23:11:35</sys_updated_on>
+    </sys_ui_page>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>2831a0a4c3333210d70bb342b4013127</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-19 19:38:46</sys_created_on>
+        <sys_id>c6fe2868c3733210d70bb342b4013149</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-19 19:38:46</sys_updated_on>
+        <table>sys_ui_page</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

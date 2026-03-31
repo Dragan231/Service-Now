@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_adoption_center" label="Adoption center" language="en" table="u_dogs">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_adoption_center</element>
+            <help/>
+            <hint/>
+            <label>Adoption center</label>
+            <language>en</language>
+            <name>u_dogs</name>
+            <plural>Adoption centers</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-17 16:51:33</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Adoption center</sys_name>
+            <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+            <sys_update_name>sys_documentation_u_dogs_u_adoption_center_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-17 16:51:33</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

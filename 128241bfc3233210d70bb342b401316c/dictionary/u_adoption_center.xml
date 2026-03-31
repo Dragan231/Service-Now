@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="95323df3c3673210d70bb342b40131bb" label="Adoption Center" max_length="40" name="u_adoption_center" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <element label="Phone " max_length="40" name="u_phone" type="phone_number_e164"/>
+        <element label="Dogs" max_length="32" name="u_dogs" reference="u_dogs" type="reference"/>
+        <element label="Email" max_length="100" name="u_email" type="string"/>
+        <element label="Name" max_length="100" name="u_name" type="string"/>
+        <index name="index">
+            <element name="u_dogs"/>
+        </index>
+    </element>
+</database>

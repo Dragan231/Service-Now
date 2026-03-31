@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 13:13:06</sys_created_on>
+        <sys_id>4d8389ffc3233210d70bb342b4013124</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_dogs.adopter</sys_name>
+        <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+        <sys_security_acl display_value="u_dogs">0d8389ffc3233210d70bb342b401311e</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_4d8389ffc3233210d70bb342b4013124</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 13:13:06</sys_updated_on>
+        <sys_user_role display_value="adopter" name="adopter">fc8349ffc3233210d70bb342b4013152</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Fetch">128241bfc3233210d70bb342b401316c</application>
+        <file_path/>
+        <instance_id>858f0cae934ade18d9f6ddd548373ceb</instance_id>
+        <instance_name>dev291923</instance_name>
+        <name>sys_security_acl_role_4d8389ffc3233210d70bb342b4013124</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-17 13:13:06</sys_created_on><sys_id>4d8389ffc3233210d70bb342b4013124</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_dogs.adopter</sys_name><sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package><sys_policy/><sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope><sys_security_acl display_value="u_dogs">0d8389ffc3233210d70bb342b401311e</sys_security_acl><sys_update_name>sys_security_acl_role_4d8389ffc3233210d70bb342b4013124</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-17 13:13:06</sys_updated_on><sys_user_role display_value="adopter" name="adopter">fc8349ffc3233210d70bb342b4013152</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-894003063</payload_hash>
+        <record_name>u_dogs.adopter</record_name>
+        <reverted_from/>
+        <source>7ca39aecc891221055906c7518aa2d62</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 13:13:06</sys_created_on>
+        <sys_id>458389ffc3233210d70bb342b4013136</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cfbedb88b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 13:13:06</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>c98389fffa233210a58866f2b9f50435</update_guid>
+        <update_guid_history>c98389fffa233210a58866f2b9f50435:-894003063</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="u_dogs.adopter">c22afe48c3333210d70bb342b4013156</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 16:29:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>1d1e6dd500684dc68d1dc1069ab3df11</sys_id>
+        <sys_metadata>4d8389ffc3233210d70bb342b4013124</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_dogs.adopter</sys_name>
+        <sys_package display_value="Fetch" source="128241bfc3233210d70bb342b401316c">128241bfc3233210d70bb342b401316c</sys_package>
+        <sys_parent display_value="u_dogs">0d8389ffc3233210d70bb342b401311e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Fetch">128241bfc3233210d70bb342b401316c</sys_scope>
+        <sys_scope_delete display_value="">c92fd61c4bbf4be5909cf2aa8d268e99</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_4d8389ffc3233210d70bb342b4013124</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_4d8389ffc3233210d70bb342b4013124">458389ffc3233210d70bb342b4013136</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 16:29:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
